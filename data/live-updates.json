@@ -1,6 +1,6 @@
 {
   "title": "ECHO-7 Public Signal Feed",
-  "updatedAt": "2026-12-05T20:34:56.298880+00:00",
+  "updatedAt": "2026-12-06T07:41:11.336546+00:00",
   "status": "ok",
   "notice": "Automatically collected public RSS snapshots. Reddit/community posts are unverified leads, not confirmed sightings; firsthand-style labels are keyword hints, not identity verification.",
   "feeds": [
@@ -60,6 +60,15 @@
     }
   ],
   "items": [
+    {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-06T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
     {
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
@@ -138,15 +147,6 @@
       "source": "NASA News",
       "publishedAt": "2026-12-03T19:27:00+00:00",
       "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-03T18:00:00+00:00",
-      "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years [&#8230;]",
       "sourceType": "official",
       "firsthand": false
     }
