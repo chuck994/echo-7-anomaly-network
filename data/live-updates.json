@@ -1,6 +1,6 @@
 {
   "title": "ECHO-7 Public Signal Feed",
-  "updatedAt": "2026-12-08T02:08:30.761856+00:00",
+  "updatedAt": "2026-12-08T18:36:58.833462+00:00",
   "status": "ok",
   "notice": "Automatically collected public RSS snapshots. Reddit/community posts are unverified leads, not confirmed sightings; firsthand-style labels are keyword hints, not identity verification.",
   "feeds": [
@@ -61,6 +61,42 @@
   ],
   "items": [
     {
+      "title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
+      "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-08T17:39:48+00:00",
+      "summary": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation and fierce stellar winds from the large [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-08T16:58:13+00:00",
+      "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity’s team recently came across shiny [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-08T08:16:43+00:00",
+      "summary": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex from Roman Space Telescope Explanation: How do stars form and die? To help answer [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
+      "title": "Flooding Along the Saint Johns River",
+      "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "summary": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
       "title": "NASA’s Roman Space Telescope First Images Revealed",
       "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
       "source": "NASA News",
@@ -111,42 +147,6 @@
       "source": "NASA News",
       "publishedAt": "2026-12-07T20:32:40+00:00",
       "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-07T20:31:28+00:00",
-      "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-07T20:31:11+00:00",
-      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-07T20:30:27+00:00",
-      "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "Satellites in the Thermosphere",
-      "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-07T17:00:00+00:00",
-      "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
       "sourceType": "official",
       "firsthand": false
     }
