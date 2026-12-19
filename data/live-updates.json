@@ -1,6 +1,6 @@
 {
   "title": "ECHO-7 Public Signal Feed",
-  "updatedAt": "2026-12-19T05:20:00.180834+00:00",
+  "updatedAt": "2026-12-19T12:19:24.907872+00:00",
   "status": "ok",
   "notice": "Automatically collected public RSS snapshots. Reddit/community posts are unverified leads, not confirmed sightings; firsthand-style labels are keyword hints, not identity verification.",
   "feeds": [
@@ -48,7 +48,7 @@
     },
     {
       "source": "r/UFOs search: South Carolina",
-      "message": "HTTP Error 404: Not Found"
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "r/Charleston search: UFO",
@@ -60,6 +60,15 @@
     }
   ],
   "items": [
+    {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-19T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
     {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
@@ -138,15 +147,6 @@
       "source": "NASA News",
       "publishedAt": "2026-12-18T15:27:54+00:00",
       "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-18T15:26:35+00:00",
-      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical [&#8230;]",
       "sourceType": "official",
       "firsthand": false
     }
