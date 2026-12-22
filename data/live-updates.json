@@ -1,6 +1,6 @@
 {
   "title": "ECHO-7 Public Signal Feed",
-  "updatedAt": "2026-12-22T00:42:12.564820+00:00",
+  "updatedAt": "2026-12-22T14:10:45.873472+00:00",
   "status": "ok",
   "notice": "Automatically collected public RSS snapshots. Reddit/community posts are unverified leads, not confirmed sightings; firsthand-style labels are keyword hints, not identity verification.",
   "feeds": [
@@ -60,6 +60,15 @@
     }
   ],
   "items": [
+    {
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-22T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
     {
       "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
@@ -138,15 +147,6 @@
       "source": "NASA News",
       "publishedAt": "2026-12-21T15:00:28+00:00",
       "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-21T05:05:00+00:00",
-      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&#8230;]",
       "sourceType": "official",
       "firsthand": false
     }
