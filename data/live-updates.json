@@ -1,6 +1,6 @@
 {
   "title": "ECHO-7 Public Signal Feed",
-  "updatedAt": "2026-12-30T19:37:34.552529+00:00",
+  "updatedAt": "2026-12-31T06:33:28.027552+00:00",
   "status": "ok",
   "notice": "Automatically collected public RSS snapshots. Reddit/community posts are unverified leads, not confirmed sightings; firsthand-style labels are keyword hints, not identity verification.",
   "feeds": [
@@ -61,6 +61,33 @@
   ],
   "items": [
     {
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-31T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
+      "title": "Counting Down to 2027: One",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-31T05:00:00+00:00",
+      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "source": "NASA News",
+      "publishedAt": "2026-12-30T20:20:27+00:00",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
       "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
       "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
       "source": "NASA News",
@@ -120,33 +147,6 @@
       "source": "NASA News",
       "publishedAt": "2026-12-29T15:23:02+00:00",
       "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA&#8217;s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out [&#8230;]",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-29T05:05:00+00:00",
-      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The [&#8230;]",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "Counting Down to 2027: Three",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-29T05:00:00+00:00",
-      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-28T20:58:44+00:00",
-      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations [&#8230;]",
       "sourceType": "official",
       "firsthand": false
     }
