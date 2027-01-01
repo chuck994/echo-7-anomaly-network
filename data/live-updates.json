@@ -1,6 +1,6 @@
 {
   "title": "ECHO-7 Public Signal Feed",
-  "updatedAt": "2026-12-31T19:54:47.230945+00:00",
+  "updatedAt": "2027-01-01T07:01:48.744625+00:00",
   "status": "ok",
   "notice": "Automatically collected public RSS snapshots. Reddit/community posts are unverified leads, not confirmed sightings; firsthand-style labels are keyword hints, not identity verification.",
   "feeds": [
@@ -61,6 +61,33 @@
   ],
   "items": [
     {
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "source": "NASA News",
+      "publishedAt": "2027-01-01T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
+      "title": "2027 and Still Counting",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "source": "NASA News",
+      "publishedAt": "2027-01-01T05:00:00+00:00",
+      "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "source": "NASA News",
+      "publishedAt": "2027-01-01T03:02:03+00:00",
+      "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
+    {
       "title": "What’s Up: January 2027 Skywatching Tips from NASA",
       "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
       "source": "NASA News",
@@ -120,33 +147,6 @@
       "source": "NASA News",
       "publishedAt": "2026-12-30T19:07:59+00:00",
       "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8230;]",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "Snowy Chicago",
-      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-30T16:33:12+00:00",
-      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. [&#8230;]",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-30T05:05:00+00:00",
-      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the [&#8230;]",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "Counting Down to 2027: Two",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-30T05:00:00+00:00",
-      "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
       "sourceType": "official",
       "firsthand": false
     }
