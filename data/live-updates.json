@@ -1,6 +1,6 @@
 {
   "title": "ECHO-7 Public Signal Feed",
-  "updatedAt": "2027-01-01T19:55:40.257143+00:00",
+  "updatedAt": "2027-01-02T06:32:32.093599+00:00",
   "status": "ok",
   "notice": "Automatically collected public RSS snapshots. Reddit/community posts are unverified leads, not confirmed sightings; firsthand-style labels are keyword hints, not identity verification.",
   "feeds": [
@@ -60,6 +60,15 @@
     }
   ],
   "items": [
+    {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "source": "NASA News",
+      "publishedAt": "2027-01-02T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in [&#8230;]",
+      "sourceType": "official",
+      "firsthand": false
+    },
     {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
@@ -138,15 +147,6 @@
       "source": "NASA News",
       "publishedAt": "2026-12-30T19:21:39+00:00",
       "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]",
-      "sourceType": "official",
-      "firsthand": false
-    },
-    {
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "source": "NASA News",
-      "publishedAt": "2026-12-30T19:07:59+00:00",
-      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8230;]",
       "sourceType": "official",
       "firsthand": false
     }
